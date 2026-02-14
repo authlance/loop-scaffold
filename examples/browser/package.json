@@ -18,14 +18,14 @@
     "lib"
   ],
   "dependencies": {
-    "@authlance/core": "^1.0.1",
-    "@authlance/common": "^1.0.1",
+    "@authlance/core": "^1.0.2",
+    "@authlance/common": "^1.0.2",
     "@loop/loop-layout": "^1.0.1",
-    "@authlance/events-queue": "^1.0.1",
-    "@authlance/identity": "^1.0.1",
-    "@authlance/postmark": "^1.0.1",
-    "@authlance/ui": "^1.0.1",
-    "@authlance/sequelize": "^1.0.1",
+    "@authlance/events-queue": "^1.0.2",
+    "@authlance/identity": "^1.0.2",
+    "@authlance/postmark": "^1.0.2",
+    "@authlance/ui": "^1.0.2",
+    "@authlance/sequelize": "^1.0.2",
     "@loop/core": "^1.0.1",
     "@ory/elements-react": "1.1.0"
   },
@@ -50,9 +50,8 @@
     "unpublish": "echo 'Package not published, skipping.'"
   },
   "devDependencies": {
-    "@authlance/cli": "1.0.1",
-    "@authlance/ext-scripts": "1.0.1",
-    "@tailwindcss/postcss7-compat": "^2.2.17",
+    "@authlance/cli": "1.0.2",
+    "@authlance/ext-scripts": "1.0.2",
     "@tailwindcss/typography": "^0.5.12",
     "autoprefixer": "^10.4.20",
     "class-variance-authority": "^0.7.0",
